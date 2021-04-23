@@ -17,6 +17,6 @@ MVP FEATURES
 
 BONUS FEATURES
 * Playing songs with continuous play and customizable wave forms (integrated with wavesurfer)
-* Playlists
+* Playlists (Create, Reorder, Protected)
 * User Pages
 
